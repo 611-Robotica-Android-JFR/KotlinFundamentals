@@ -1,6 +1,7 @@
 package com.pjasoft.lib
 
 fun main(){
+    // COSITAS PARA REVERTIR
 //  // Ctrl K Ctrl C
 //    // Ctrl K Ctrl U
 //    // Variables INMUTABLES
