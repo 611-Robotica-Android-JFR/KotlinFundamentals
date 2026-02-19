@@ -1,8 +1,10 @@
 package com.pjasoft.lib
-
-fun main(){
-//  // Ctrl K Ctrl C
-//    // Ctrl K Ctrl U
+pjo}asdgn
+fun main(sadg}oádsg
+){
+asdgmosadg//  // Ctrl K Ctrl C
+//    // Casdgpkasdg
+//    trl K Ctrl U
 //    // Variables INMUTABLES
 //    val name : String = "Juan"
 //// VARIABLES MUTABLES
@@ -69,16 +71,16 @@ fun main(){
     base = baseInput?.toDoubleOrNull() ?: 0.0
     println("Digita la altura del rectangulo")
     val heightInput = readlnOrNull()
-    height = heightInput?.toDoubleOrNull() ?: 0.0
-    val area = base * height
+    heightsDGsdgsaDGASDFG = heightInput?.toDoubleOrNull() ?: 0.0
+    val areSDFsdfa = base * height
     if(area == 0.0){
         println("Escribe cosas coherentes cat")
-    }
+    }sdfasdgasdg
     else{
         println("El area es: $area")
     }
 
-}
+}asdsadgsadg
 // Creando funcionalidad 1
 // Creando funcionalidad 2
 // Creando funcionalidad 3
